@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nadhira & Reyhan - Timeline Journey</title>
+  <meta name="description" content="Undangan digital Nadhira & Reyhan dengan konsep Timeline Journey.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <audio id="bgMusic" src="https://files.catbox.moe/ounkt4.mp3" loop preload="none"></audio>
+
+  <div class="scroll-glow" aria-hidden="true"></div>
+  <div class="cursor-light" aria-hidden="true"></div>
+
+  <header class="portal-section panel active" id="opening" data-theme="0">
+    <div class="portal-bg" aria-hidden="true">
+      <img src="assets/portal.png" alt="">
+      <span class="portal-ring ring-one"></span>
+      <span class="portal-ring ring-two"></span>
+      <span class="portal-ring ring-three"></span>
+    </div>
+    <p class="bismillah">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+    <p class="eyebrow">Every story has a beginning...</p>
+    <h1>Nadhira & Reyhan</h1>
+    <p class="date-line">Sabtu, 12 Desember 2026</p>
+    <button class="journey-button" id="startJourney" type="button">
+      <span>Start The Journey</span>
+    </button>
+    <p class="scroll-hint">Scroll untuk memulai perjalanan</p>
+  </header>
+
+  <main>
+    <section class="panel countdown-panel" id="countdown" data-theme="1">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Countdown</p>
+        <h2>Waktu terus berjalan menuju hari istimewa</h2>
+        <p>12 Desember 2026 | 08.00 WIB</p>
+      </div>
+      <div class="countdown-grid reveal stagger" aria-live="polite">
+        <div><strong id="days">000</strong><span>Hari</span></div>
+        <div><strong id="hours">00</strong><span>Jam</span></div>
+        <div><strong id="minutes">00</strong><span>Menit</span></div>
+        <div><strong id="seconds">00</strong><span>Detik</span></div>
+      </div>
+    </section>
+
+    <section class="panel prayer-panel" id="salam" data-theme="2">
+      <div class="glass-copy reveal">
+        <p class="arabic">اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ</p>
+        <p class="quote-label">(QS. Ar-Rum: 21)</p>
+        <blockquote>"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan hidup agar kamu merasa tenteram dan dipenuhi kasih sayang."</blockquote>
+      </div>
+    </section>
+
+    <section class="panel couple-panel" id="couple" data-theme="3">
+      <div class="section-copy reveal">
+        <p class="eyebrow">The Couple</p>
+        <h2>From two paths... into one journey.</h2>
+      </div>
+      <div class="couple-grid">
+        <article class="person-card reveal">
+          <img src="assets/bride.png" alt="Ilustrasi cinematic Nadhira">
+          <h3>Nadhira Ayunindya Zahra</h3>
+          <p>Putri Sulung dari Bapak Yusuf & Ibu Aisyah</p>
+        </article>
+        <div class="ampersand reveal">&</div>
+        <article class="person-card reveal">
+          <img src="assets/groom.png" alt="Ilustrasi cinematic Reyhan">
+          <h3>Reyhan Rafasya Fahmi</h3>
+          <p>Putra Bungsu dari Bapak Harun & Ibu Khadijah</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="timeline-section" id="story" data-theme="4">
+      <div class="timeline-head reveal">
+        <p class="eyebrow">Timeline Story</p>
+        <h2>Perjalanan Cinta</h2>
+      </div>
+      <div class="timeline-track" aria-hidden="true">
+        <span class="timeline-progress"></span>
+      </div>
+      <article class="moment left reveal" data-moment="1">
+        <span class="node"></span>
+        <p class="chapter">01</p>
+        <h3>The First Meeting</h3>
+        <h4>Awal dari segalanya</h4>
+        <p>Tidak ada yang menyangka bahwa sebuah pertemuan sederhana akan menjadi awal dari cerita panjang ini.</p>
+      </article>
+      <article class="moment right reveal" data-moment="2">
+        <span class="node"></span>
+        <p class="chapter">02</p>
+        <h3>The Beginning</h3>
+        <h4>Cerita mulai tumbuh</h4>
+        <p>Dari obrolan kecil, tawa sederhana, hingga akhirnya menjadi kebiasaan yang tak tergantikan.</p>
+      </article>
+      <article class="moment left reveal" data-moment="3">
+        <span class="node"></span>
+        <p class="chapter">03</p>
+        <h3>The Commitment</h3>
+        <h4>Memilih untuk tetap bersama</h4>
+        <p>Kami belajar memahami, menerima, dan berjalan berdampingan melewati setiap fase kehidupan.</p>
+      </article>
+      <article class="moment right reveal" data-moment="4">
+        <span class="node"></span>
+        <p class="chapter">04</p>
+        <h3>The Proposal</h3>
+        <h4>Sebuah langkah besar</h4>
+        <p>Dengan keyakinan dan doa, kami memutuskan untuk melangkah ke tahap yang lebih serius.</p>
+      </article>
+      <article class="moment final left reveal" data-moment="5">
+        <span class="node"></span>
+        <p class="chapter">05</p>
+        <h3>The Wedding</h3>
+        <h4>Puncak perjalanan</h4>
+        <p>Dan kini, kami sampai pada titik di mana dua perjalanan menjadi satu tujuan yang sama.</p>
+      </article>
+    </section>
+
+    <section class="panel details-panel" id="details" data-theme="5">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Wedding Details</p>
+        <h2>Hari yang ditunggu</h2>
+      </div>
+      <div class="detail-grid">
+        <article class="detail-card reveal">
+          <span>Akad Nikah</span>
+          <h3>Sabtu, 12 Desember 2026</h3>
+          <p>08.00 WIB</p>
+          <p>Masjid Al-Ikhlas</p>
+        </article>
+        <article class="detail-card reveal">
+          <span>Reception</span>
+          <h3>Sabtu, 12 Desember 2026</h3>
+          <p>11.00 - 14.00 WIB</p>
+          <p>Gedung Serbaguna Bahagia</p>
+        </article>
+      </div>
+      <a class="outline-button reveal" href="https://www.google.com/maps/search/?api=1&query=Gedung%20Serbaguna%20Bahagia" target="_blank" rel="noreferrer">Lihat Lokasi</a>
+    </section>
+
+    <section class="panel gallery-panel" id="gallery" data-theme="6">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Gallery</p>
+        <h2>Setiap momen adalah bagian dari perjalanan ini.</h2>
+      </div>
+      <div class="gallery-grid">
+        <figure class="reveal"><img src="assets/gallery-1.png" alt="Momen perjalanan cinta bernuansa ungu dan pink"></figure>
+        <figure class="reveal"><img src="assets/gallery-2.png" alt="Momen lamaran bernuansa hangat"></figure>
+        <figure class="reveal"><img src="assets/gallery-3.png" alt="Momen hari pernikahan bernuansa gold"></figure>
+      </div>
+    </section>
+
+    <section class="panel rsvp-panel" id="rsvp" data-theme="7">
+      <div class="section-copy reveal">
+        <p class="eyebrow">RSVP</p>
+        <h2>Kehadiran Anda adalah bagian dari cerita kami.</h2>
+      </div>
+      <div class="rsvp-wrap">
+        <form class="rsvp-form reveal" id="rsvpForm">
+          <label>Nama<input type="text" name="name" placeholder="Nama Anda" required></label>
+          <label>Jumlah tamu<input type="number" name="guests" min="1" max="10" value="1" required></label>
+          <fieldset>
+            <legend>Pilihan Kehadiran</legend>
+            <label><input type="radio" name="status" value="InsyaAllah hadir" checked> InsyaAllah hadir</label>
+            <label><input type="radio" name="status" value="Maaf tidak bisa hadir"> Maaf tidak bisa hadir</label>
+            <label><input type="radio" name="status" value="Masih ragu"> Masih ragu</label>
+          </fieldset>
+          <label>Pesan / doa<textarea name="message" rows="4" placeholder="Tulis doa terbaik..."></textarea></label>
+          <button class="journey-button compact" type="submit"><span>Kirim</span></button>
+        </form>
+        <aside class="guest-list reveal">
+          <h3>Daftar Kehadiran</h3>
+          <ul id="guestList">
+            <li><strong>Anisa</strong> - InsyaAllah hadir (2 orang)</li>
+            <li><strong>Budi</strong> - Masih ragu</li>
+            <li><strong>Rina</strong> - Tidak bisa hadir</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="panel gift-panel" id="gift" data-theme="8">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Wedding Gift</p>
+        <h2>Doa Anda adalah hadiah terindah.</h2>
+        <p>Namun apabila ingin memberikan tanda kasih:</p>
+      </div>
+      <div class="gift-grid">
+        <article class="gift-card reveal">
+          <span>Bank BCA</span>
+          <strong>1234567890</strong>
+          <p>a.n Nadhira</p>
+          <button class="copy-button" data-copy="1234567890" type="button">Salin</button>
+        </article>
+        <article class="gift-card reveal">
+          <span>Bank Mandiri</span>
+          <strong>0987654321</strong>
+          <p>a.n Reyhan</p>
+          <button class="copy-button" data-copy="0987654321" type="button">Salin</button>
+        </article>
+      </div>
+      <p class="copied-toast" id="copyToast">Copied!</p>
+    </section>
+
+    <section class="closing-panel panel" id="closing" data-theme="9">
+      <div class="final-burst" aria-hidden="true"></div>
+      <div class="closing-copy reveal">
+        <p class="eyebrow">Every moment led to this day...</p>
+        <h2>Dan perjalanan ini baru saja dimulai.</h2>
+        <h3>Nadhira & Reyhan</h3>
+        <p>Our forever starts now ✨</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
